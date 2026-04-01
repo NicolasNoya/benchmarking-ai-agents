@@ -1,0 +1,8 @@
+Compare these two answers to the same question.
+Answer 1: "{answer_a}"
+Answer 2: "{answer_b}"
+
+Are these answers consistent and referring to the same fact? 
+(e.g., "Java 17" and "Java SDK 17" are YES. "Python" and "Java" are NO).
+
+Return ONLY "YES" or "NO".

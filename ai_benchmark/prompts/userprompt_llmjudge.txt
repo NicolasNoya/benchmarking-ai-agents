@@ -1,0 +1,15 @@
+user_prompt = f"""
+### CONTEXT
+**User Question:** {user_request}
+
+### GROUND TRUTH (TOOL OUTPUTS)
+{evidence_text}
+
+### AGENT ANSWER
+{agent_response}
+
+### YOUR EVALUATION TASK
+{rubric}
+
+IMPORTANT: Return ONLY the raw JSON string. No markdown blocks, no conversational text.
+"""

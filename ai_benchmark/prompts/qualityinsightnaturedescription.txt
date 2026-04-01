@@ -1,0 +1,7 @@
+The nature of quality insights to retrieve could be of the following types:
+
+- cloud-detection-patterns: Detects patterns in code or infrastructure related to cloud environments, such as misconfigurations, unsafe API usage, or practices that could lead to cloud security or reliability issues.
+- green-detection-patterns: Identifies code hygiene and performance issues, such as inefficient loops, redundant  operations, or patterns that waste computational resources. Helps ensure clean, maintainable, and efficient code.
+- cve: Checks for known vulnerabilities in software components or dependencies, referencing the Common Vulnerabilities and Exposures (CVE) database. Alerts when your code or libraries use vulnerable versions.
+- structural-flaws: Detects architectural and design issues in code, including deadlocks, memory leaks, overly complex structures, or violations of design principles that reduce maintainability or reliability.
+- iso-5055: Analyzes code against ISO/IEC 5055 software quality standards, measuring reliability, efficiency, and maintainability. Includes checks on error-prone components, response times, and complexity metrics.

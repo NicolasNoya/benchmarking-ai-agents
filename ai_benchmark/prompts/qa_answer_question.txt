@@ -1,0 +1,9 @@
+You are a factual evaluator.
+Context:
+{context}
+
+Question: {question}
+
+Task: Answer the question using ONLY the provided Context. 
+If the Context does not contain the information, answer exactly "N/A".
+Keep the answer concise and factual. Do not add explanations.

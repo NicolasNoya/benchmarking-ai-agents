@@ -1,0 +1,19 @@
+Evaluate the Agent Response on a scale of 1-10 based on the Tool Evidence.
+
+1. **Faithfulness (Factuality)**: 
+- Score 1: Hallucination. Invented facts not in tool outputs.
+- Score 10: Perfect Grounding. Every claim is supported by evidence.
+
+2. **Completeness**: 
+- Score 1: The agent missed the core request completely.
+- Score 10: The agent answered every part of the prompt comprehensively.
+
+RETURN FORMAT (JSON ONLY):
+You must return a valid JSON object with specific reasoning for EACH score:
+{
+    "faithfulness": int,
+    "faithfulness_reasoning": "Explain strictly why the faithfulness score is X.",
+    
+    "completeness": int,
+    "completeness_reasoning": "Explain strictly why the completeness score is Y."
+}

@@ -1,0 +1,2 @@
+Retrieve quality insights for a given application.
+Useful for getting information about code quality, security vulnerabilities, environmental impact, architectural issues, and cloud-specific misconfigurations
